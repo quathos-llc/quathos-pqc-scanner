@@ -1,0 +1,9 @@
+Quathos PQC local scanner (quathos-pqc-scan)
+Copyright 2026 Quathos LLC
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This bundle contains the scanner only: source, compiled artifact, endpoint and
+key-management inventory, classification, CycloneDX output and its exports. It
+reads; it does not execute, exercise or weaken cryptography, and it does not
+send anything anywhere on its own.
